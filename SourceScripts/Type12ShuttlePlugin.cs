@@ -6,9 +6,12 @@ using HarmonyLib;
 using NuclearOption.Networking;
 using UnityEngine;
 
+[assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
+
 namespace Type12ShuttleMod
 {
-    [BepInPlugin("com.daniel.type12shuttle", "Type-12 Tactical Shuttle", "0.1.12")]
+    [BepInPlugin("com.daniel.type12shuttle", "Type-12 Tactical Shuttle", "1.0.0")]
     public class Type12ShuttlePlugin : BaseUnityPlugin
     {
         public static Type12ShuttlePlugin Instance { get; private set; }
