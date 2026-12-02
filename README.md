@@ -42,5 +42,5 @@ A custom Starfleet **Type-12 Tactical Shuttle** aircraft and weapon systems mod 
    `Nuclear Option/BepInEx/plugins/Type-12/`
 
 
-## AI ASSISTED CONTENT WARNING
-The scripting was originally done via translating pseudo-code to C# using Gemini, but was then rewritten partially by myself, all models, sounds, documentation, and writing in general was done by a human, including in the future.
+## AI ASSISTANCE DISCLOSURE
+C# scripting, build tooling, and initial documentation *scaffolding* were created with AI assistance (Gemini and OpenAi Codex) and directed/edited by the author. A complete human rewrite of the C# scripts is planned.
