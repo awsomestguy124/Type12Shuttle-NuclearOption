@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1706624141, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: PhotonTorpedo_info
+  m_EditorClassIdentifier:
+  weaponPrefab: {fileID: 1709254077376921, guid: 684adbb55e47461bbfb97426acd1e528, type: 2}
+  effectiveness:
+    antiSurface: 0.75
+    antiAir: 0.95
+    antiMissile: 0.05
+    antiRadar: 0
+  targetRequirements:
+    lineOfSight: 1
+    minAltitude: 0
+    maxAltitude: 100000
+    minRange: 500
+    maxRange: 30000
+    maxSpeed: 100000
+    minIR: 0
+    minRadar: 0
+    minAlignment: 30
+    minOwnerSpeed: 0
+    minValue: 0
+  pK: 2
+  weaponName: Type-12 Micro Photon Torpedo
+  shortName: T-12 MPT
+  description: Sub-compact matter/antimatter micro photon torpedo designed for shuttlecraft bays. Features high-density penetrating thermal-kinetic yield with a tight, localized spatial distortion burst. Guided by hybrid datalink/ARH/IR tracking.
+  fireInterval: 0.25
+  muzzleVelocity: 0
+  maxSpeed: -1
+  dragCoef: 0.1
+  gravMult: 1
+  pierceDamage: 1800
+  blastDamage: 1450
+  weaponIcon: {fileID: 21300000, guid: 03f814e296d219a49b392aff92602152, type: 2}
+  armorTierEffectiveness: 5
+  airburstHeight: 0
+  visibilityWhenFired: 3000
+  costPerRound: 0.75
+  massPerRound: 85
+  useWeaponDoors: 1
+  boresight: 0
+  laserGuided: 0
+  missile: 1
+  bomb: 0
+  glideBomb: 0
+  gun: 0
+  overHorizon: 0
+  nuclear: 0
+  strategic: 0
+  energy: 0
+  jammer: 0
+  troops: 0
+  hideInDisplay: 0
+  cargo: 0
+  rearmGround: 0
+  rearmShip: 0
+  sling: 0
+
+

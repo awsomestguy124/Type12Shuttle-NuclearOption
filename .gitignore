@@ -1,0 +1,24 @@
+# Local scratch/debug scripts, logs, and compiled build outputs
+/scratch/
+/Release/
+/NuclearOptionExport/
+/NuclearOptionBuilds/
+/2026-10-08/
+/HolyTomeRendered/
+/Assets/
+
+# Stray binaries, logs, backups, and OS/IDE files
+*.exe
+*.log
+*.bak
+*.tmp
+scratch_inspect.*
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.idea/
+
+# Unrelated third-party Blueprinter example mod
+/NuclearOptionBlueprinter/Assets/Blueprinter/Mods/155mmrailgun/
+/NuclearOptionBlueprinter/Assets/Blueprinter/Mods/155mmrailgun.meta

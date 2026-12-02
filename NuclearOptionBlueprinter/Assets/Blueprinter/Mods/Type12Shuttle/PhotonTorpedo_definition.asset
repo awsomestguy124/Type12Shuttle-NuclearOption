@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1038227444, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name: PhotonTorpedo_definition
+  m_EditorClassIdentifier: 
+  typeIdentity:
+    surface: 0
+    air: 0
+    missile: 1
+    radar: 0
+    strategic: 0
+  roleIdentity:
+    antiSurface: 0
+    antiAir: 1
+    antiMissile: 0
+    antiRadar: 0
+  jsonKey: Type12_PhotonTorpedo
+  unitName: Type-12 Micro Photon Torpedo
+  bogeyName: 
+  description: Sub-compact matter/antimatter micro photon torpedo designed for shuttlecraft bays. Features high-density penetrating thermal-kinetic yield with a tight, localized spatial distortion burst. Guided by hybrid datalink/ARH/IR tracking.
+  code: MSL
+  visibleRange: 2000
+  iconRange: 0
+  radarSize: 0.01
+  friendlyIcon: {fileID: 21300000, guid: 58600fc29f93d6a4581b3844bf4f77a7, type: 2}
+  hostileIcon: {fileID: 21300000, guid: 58600fc29f93d6a4581b3844bf4f77a7, type: 2}
+  mapIcon: {fileID: 21300000, guid: 05896d1f40157a64f803ff77e192dded, type: 2}
+  mapOrient: 1
+  IsObstacle: 1
+  iconSize: 0.5
+  mapIconSize: 0.5
+  captureCapacity: 0
+  captureStrength: 0
+  captureDefense: 0
+  length: 3.7
+  width: 0.5
+  height: 0.5
+  value: 0.75
+  mass: 85
+  manpower: 0
+  armorTier: 1
+  damageTolerance: 0
+  CanSlingLoad: 0
+  unitPrefab: {fileID: 1709254077376921, guid: 684adbb55e47461bbfb97426acd1e528, type: 2}
+  spawnOffset: {x: 0, y: 0.141, z: 0}
+  disabled: 0
+  isEventContent: 0
+  dontAutomaticallyAddToEncyclopedia: 0
+  minEditorHeight: 0
+  maxEditorHeight: 10000
