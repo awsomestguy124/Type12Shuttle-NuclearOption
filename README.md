@@ -2,6 +2,8 @@
 
 A custom Starfleet **Type-12 Tactical Shuttle** aircraft and weapon systems mod for *Nuclear Option*, built with **NuclearOptionBlueprinter** (Unity 2022.3) and **BepInEx / Harmony**.
 
+![Type-12 Tactical Shuttle firing twin phasers with hull-hugging deflector shields active](docs/img/shield_phaser_combat.png)
+
 ## Features
 
 - **Type-12 Tactical Shuttle Airframe**: Custom Unity Blueprinter aircraft assets (`NuclearOptionBlueprinter/Assets/Blueprinter/Mods/Type12Shuttle`).
@@ -12,6 +14,14 @@ A custom Starfleet **Type-12 Tactical Shuttle** aircraft and weapon systems mod 
 - **Phaser Cannon Controller (`Type12PhaserController`)**: Configurable Starfleet/Disruptor beam presets, custom RGB colors, gimbal tracking, sweeping/shearing mechanics, and dynamic glow.
 - **Photon Torpedoes (`HybridPhotonSeeker`, `TorpedoPlasmaEffect`, `ExplosionScaleController`)**: Hybrid seeker logic, procedural plasma corona visuals, and configurable explosion yield/visual scaling.
 - **BepInEx Configuration (`Type12ShuttlePlugin`)**: Full live-configurable settings via BepInEx ConfigurationManager.
+
+## Gallery
+
+![Night photon torpedo salvo and phaser strike](docs/img/photon_torpedo_salvo.png)
+*Night engagement launching a triple photon torpedo salvo alongside phaser fire.*
+
+![Symmetrical hull-hugging deflector shields in flight](docs/img/hull_hugging_shields.png)
+*Hull-hugging Starfleet deflector shield envelope active in flight.*
 
 ## Repository Structure
 
