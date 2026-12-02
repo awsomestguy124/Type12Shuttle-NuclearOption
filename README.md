@@ -40,3 +40,7 @@ A custom Starfleet **Type-12 Tactical Shuttle** aircraft and weapon systems mod 
    - `Type12ShuttlePlugin.dll` (BepInEx plugin + Harmony patches)
 4. Copy `Type12ShuttleMod.dll`, `Type12ShuttlePlugin.dll`, and your built `.nobp` blueprint into:
    `Nuclear Option/BepInEx/plugins/Type-12/`
+
+
+## AI ASSISTED CONTENT WARNING
+The scripting was originally done via translating pseudo-code to C# using Gemini, but was then rewritten partially by myself, all models, sounds, documentation, and writing in general was done by a human, including in the future.
