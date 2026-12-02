@@ -31,6 +31,15 @@ A custom Starfleet **Type-12 Tactical Shuttle** aircraft and weapon systems mod 
     └── ProjectSettings/
 ```
 
+## Install (Players)
+
+1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx) (Mono x64) into your *Nuclear Option* game folder.
+2. Install [NOBlueprinter](https://github.com/nikkorap/NOBlueprinter-Releases) into `BepInEx/plugins/`.
+3. Download the latest release `.zip` from [Releases](https://github.com/awsomestguy124/Type12Shuttle-NuclearOption/releases) (or install via [NOMM](https://github.com/Combat787/NuclearOptionModManager/) once listed) and extract its contents (`.nobp`, `Type12ShuttleMod.dll`, and `Type12ShuttlePlugin.dll`) into `BepInEx/plugins/Type-12/`.
+4. *(Recommended)* Install [BepInEx ConfigurationManager](https://github.com/BepInEx/BepInEx.ConfigurationManager) and press `F1` in-game to customize shield, phaser, and torpedo settings live.
+
+> **Multiplayer:** Requires both host and clients to have the mod installed (`Client + Server`).
+
 ## Setup (for Contributors / Building from Source)
 
 1. Install **Unity 2022.3.62f3** and **Nuclear Option** with **BepInEx 5**.
@@ -42,12 +51,12 @@ A custom Starfleet **Type-12 Tactical Shuttle** aircraft and weapon systems mod 
    `Nuclear Option/BepInEx/plugins/Type-12/`
 
 ## AI ASSISTANCE DISCLOSURE
-C# scripting, build tooling, and initial documentation *scaffolding* were created with AI assistance (Gemini and OpenAi Codex) and directed/edited by the author. A complete human rewrite of the C# scripts is planned.
+C# scripting, build tooling, and initial documentation *scaffolding* were created with AI assistance (Gemini and OpenAI Codex) and directed/edited by the author. A complete human rewrite of the C# scripts is planned.
 
 ## Credits & Licensing
 
 - **Source Code (`SourceScripts/`):** Licensed under the [MIT License](LICENSE).
 - **Sound Effects (`PhotonTorpedo_Launch.mp3`, `Type12_Phaser_Loop.mp3`):** Sourced from [TrekCore.com Audio Archive](https://www.trekcore.com/audio/). Original *Star Trek* audio, names, and trademarks are copyright © CBS Studios Inc. / Paramount Pictures and are **not** covered under the MIT License; included for non-commercial fan-mod use only.
-- **Framework:** Built for [Nuclear Option](https://store.steampowered.com/app/2168680/Nuclear_Option/) using [NOBlueprinter](https://github.com/nikkorap/NOBlueprinter-Releases) by nikkorap and [BepInEx 5](https://github.com/BepInEx/BepInEx). [Nuclear Option EULA](https://store.steampowered.com//eula/2168680_eula_0)
+- **Framework:** Built for [Nuclear Option](https://store.steampowered.com/app/2168680/Nuclear_Option/) using [NOBlueprinter](https://github.com/nikkorap/NOBlueprinter-Releases) by nikkorap and [BepInEx 5](https://github.com/BepInEx/BepInEx). [Nuclear Option EULA](https://store.steampowered.com/eula/2168680_eula_0)
 
 *Disclaimer: This is an unofficial, non-commercial modification and is not affiliated with or endorsed by Shockfront Studios, CBS Studios Inc., or Paramount Pictures.*
