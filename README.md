@@ -66,7 +66,7 @@ C# scripting, build tooling, and initial documentation *scaffolding* were create
 ## Credits & Licensing
 
 - **Source Code (`SourceScripts/`):** Licensed under the [MIT License](LICENSE).
-- **Sound Effects (`PhotonTorpedo_Launch.mp3`, `Type12_Phaser_Loop.mp3`):** Sourced from [TrekCore.com Audio Archive](https://www.trekcore.com/audio/). Original *Star Trek* audio, names, and trademarks are copyright © CBS Studios Inc. / Paramount Pictures and are **not** covered under the MIT License; included for non-commercial fan-mod use only.
+- **Sound Effects (`PhotonTorpedo_Launch.mp3`, `Type12_Phaser_Loop.mp3`):** Sourced from [TrekCore.com Audio Archive](https://www.trekcore.com/audio/). Original *Star Trek* audio, names, and trademarks are copyright © CBS Studios Inc. / Paramount Pictures and are **not** covered under the MIT License; included for non-commercial fan-mod use only. **ONLY PRESENT IN V1.0.0, ALL VERSIONS AFTER THAT USTILLIZE PROCEEDURALLY GENERATED SOUNDS USING C# SCRIPTS COVERED UNDER MIT**
 - **Framework:** Built for [Nuclear Option](https://store.steampowered.com/app/2168680/Nuclear_Option/) using [NOBlueprinter](https://github.com/nikkorap/NOBlueprinter-Releases) by nikkorap and [BepInEx 5](https://github.com/BepInEx/BepInEx). [Nuclear Option EULA](https://store.steampowered.com/eula/2168680_eula_0)
 
 *Disclaimer: This is an unofficial, non-commercial modification and is not affiliated with or endorsed by Shockfront Studios, CBS Studios Inc., or Paramount Pictures.*
